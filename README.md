@@ -1,3 +1,6 @@
+# Note
+yes this is ai. no it is not bad. no I am not stupid
+
 # usb-hdd-recovery-tools
 
 Small, read-only toolset for recovering data from a damaged external USB HDD
